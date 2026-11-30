@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Time Table</title>
+    <style>
+         body {
+            margin: 10px;
+            font-family: "Times New Roman", serif;
+        }
+
+        /* KLU */
+        h1 {
+            font-size: 20px;
+            margin: 5px 0;
+        }
+
+        p {
+            margin: 5px 0 10px 0;
+            font-size: 13px;
+        }
+
+        /* Faculty Time Table */
+        h2 {
+            background-color: rgb(61, 143, 219);
+            text-align: center;
+            padding: 5px;
+            margin: 5px 0;
+            font-size: 18px;
+        }
+
+        /* Selection area */
+        fieldset {
+            border: 1px solid #ccc;
+            padding: 8px;
+            margin-bottom: 5px;
+        }
+
+        label {
+            font-size: 12px;
+        }
+
+        select {
+            font-size: 12px;
+            margin-right: 5px;
+        }
+
+        input {
+            font-size: 12px;
+            margin-right: 5px;
+        }
+
+        /* Academic TimeTable */
+        h3 {
+            background-color: green;
+            text-align: center;
+            padding: 4px;
+            margin: 5px 0;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        /* Main table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            table-layout: fixed;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px 5px;
+            text-align: center;
+            height: 30px;
+            font-size: 11px;
+        }
+
+        th {
+            font-weight: bold;
+        }
+
+        /* Day column */
+        .day {
+            width: 2%;
+        }
+
+        /* Small period columns */
+        .small {
+            width: 4%;
+        }
+
+        /* Bigger period columns */
+        .period3,
+        .period4 {
+            width: 15%;
+        }
+
+        .period8,
+        .period9,
+        .period10 {
+            width: 15%;
+        }
+
+        /* Subject text */
+        .subject-cell {
+            text-align: left;
+            font-size: 10px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+
+        <h1> KLU</h1>
+    <p>Knowledge.Leadership.University</p>
+    <h2 style="background-color: rgb(61, 143, 219);text-align:center;">Faculty Time Table</h2>
+    <table border="1" style="width:100%">
+   <fieldset>
+<label>Select Year</label> 
+<select>
+    <option value="2023">2026-2027</option>
+    <option value="2024">2028-2029</option>
+</select>
+<label>Select Semester</label>
+<select>
+    <option value="1">Semester 1</option>
+    <option value="2">Semester 2</option>
+</select>
+<input type="submit" value="login">
+<input type="reset" value="Reset">
+
+
+</boby>
+</Style>
+
+
+
+<h3 Style="background-color:rgb(61,143,219);text-align:center;">Academic TimeTable</h3>
+<table>
+   <tr>
+    <th class="Day" style="background-color: rgb(61, 143, 219);">Day</th>
+    <th class="small"style="background-color: rgb(61, 143, 219)";>1</th>
+    <th class="small" style="background-color: rgb(61, 143, 219);">2</th>
+    <th class="small" style="background-color: rgb(61, 143, 219);">3</th>
+    <th class="small" style="background-color: rgb(61, 143, 219);">4</th>
+    <th class="small" class="small" style="background-color: rgb(61, 143, 219);">5</th>
+    <th class="small" class="small" style="background-color: rgb(61, 143, 219);">6</th>
+    <th style="background-color: rgb(61, 143, 219);">7</th>
+    <th class="small" style="background-color: rgb(61, 143, 219);">8</th>
+    <th class="small" style="background-color: rgb(61, 143, 219);">9</th>
+    <th class="small" style="background-color: rgb(61, 143, 219);">10</th>
+    </tr>
+    <tr> 
+        <th style="background-color: rgb(61, 143, 219); width:6%">Monday</th>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        
+    </tr>
+    <tr>
+        <th style="background-color: rgb(61, 143, 219); width:6%">Tuesday</th>
+        <td>-</td>
+        <td>-</td>
+        <td class="subject-cell">25CS1204E-L-S15MA<br>RoomNo-C009</td>
+        <td class="subject-cell">25CS1204E-L-S15MA<br>RoomNo-C009</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+    </tr>
+
+     <tr>
+        <th style="background-color: rgb(61, 143, 219); width:6%">wednesday</th>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+    </tr>
+
+     <tr>
+        <th style="background-color: rgb(61, 143, 219); width:6%">Thursday</th>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td class="subject-cell">25SC1404E-P-S15A<br>RoomNo-F607</td>
+        <td class="subject-cell">25SC1404E-P-S15A<br>RoomNo-F607</td>
+        <td></td>
+    </tr>
+
+     <tr>
+        <th style="background-color: rgb(61, 143, 219); width:6%">Friday</th>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td class="subject-cell">25SC12024E-P-S15A<br>RoomNo-F406</td>
+        <td class="subject-cell">25SC1204E-P-S15A<br>RoomNo-F406</td>
+        <td>-</td>
+    </tr>
+
+     <tr>
+        <th style="background-color: rgb(61, 143, 219); width:6%">Saturday</th>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td class="subject-cell">25CS1204E-L-S15MA<br>RoomNo-F107</td>
+        <td class="subject-cell">25CS1204E-L-S15MA<br>RoomNo-F107</td>
+        <td>-</td>
+        <td>-</td>
+    </tr>
+
+
+
+
+
+</table>
+
+</body>
+</html>
