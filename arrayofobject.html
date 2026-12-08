@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Array of object in html</h1>
+    <script>
+        let people = [
+            {name: "Renuka" , age: 18, city: "New York"},
+            {name: "Sai" , age: 107, city: "Mental Hospital"},
+            {name: "satya",age:300, city:"mental Hospital"}
+        ];
+         document.write("<h2>People Details</h2>");
+
+         people.forEach(people=>{
+            document.write("name:"+ people.name + " city: " + people.city + "<br><br>");
+            document.write("age:" + people.age + " city: " + people.city + "<br><br>");
+         });
+    </script>
+</body>
+</html>

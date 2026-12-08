@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <H1> Example for Key Board Event</H1>
+    <input type="text" id="myInput" placeholder="Type something...">
+    <script>
+        var input = document.getElementById("myInput");
+        input .addEventListener("keydown", function(event) {
+            console.log("Key down: " + event.key);
+        });
+        input.addEventListener("keyup", function(event) {
+            console.log("Key up: " + event.key);
+        });
+        input.addEventListener("keypress", function(event) {
+            console.log("Key press: " + event.key);
+        });
+        </script>
+    
+</body>
+</html>
